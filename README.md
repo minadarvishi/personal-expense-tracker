@@ -1,5 +1,7 @@
 # Personal Expense Tracker
 
+#### Video Demo: https://drive.google.com/file/d/1Dc4YwSVeJ4IwE5SfSokqSL2JuN5n94Ys/view?usp=drivesdk
+
 ## Description
 
 Personal Expense Tracker is a command-line application written in Python that helps users record and manage their personal finances. The program allows users to add income and expense transactions, save them to a CSV file, display previously saved records, and calculate their current balance.
@@ -39,14 +41,8 @@ This project demonstrates the use of modular programming, file persistence, auto
 
 ## How to Run
 
-```bash
 python project.py
-
-```
 
 ## Testing
 
-```bash
 pytest
-
-```
